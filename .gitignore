@@ -1,0 +1,20 @@
+# pliki binarne
+sudoku_gui
+*.o
+*.out
+
+# katalogi buildów
+build/
+cmake-build-*/
+
+# pliki tymczasowe
+*.log
+*.tmp
+
+# czcionki systemowe – nie wrzucaj tych z /usr/share/fonts
+/usr/share/fonts/
+
+# pliki SFML (jeśli lokalne)
+*.so
+*.dll
+*.dylib
